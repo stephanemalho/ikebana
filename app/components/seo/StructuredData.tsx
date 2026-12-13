@@ -8,7 +8,7 @@ const structuredData = {
         {
             "@type": "NonprofitOrganization",
             "@id": `${siteUrl}#organization`,
-            name: "Ikebana Ohara - Chapitre Yvelines",
+            name: "Ikebana Ohara - Chapitre Yvelines Paris",
             alternateName: "Ikebana école Ohara - Chapitre Yvelines Paris",
             legalName: "IKEBANA OHARA YVELINES BORDS DE SEINE",
             url: siteUrl,
@@ -17,7 +17,7 @@ const structuredData = {
             foundingDate: "2018-09-22",
             address: {
                 "@type": "PostalAddress",
-                streetAddress: "26 44 RUE DU PLATEAU DU MOULIN",
+                streetAddress: "26 RUE DU PLATEAU DU MOULIN",
                 postalCode: "78700",
                 addressLocality: "Conflans-Sainte-Honorine",
                 addressRegion: "Île-de-France",
@@ -76,7 +76,7 @@ const structuredData = {
                 "@type": "Place",
                 address: {
                     "@type": "PostalAddress",
-                    streetAddress: "26 44 RUE DU PLATEAU DU MOULIN",
+                    streetAddress: "26 RUE DU PLATEAU DU MOULIN",
                     postalCode: "78700",
                     addressLocality: "Conflans-Sainte-Honorine",
                     addressRegion: "Île-de-France",
@@ -88,7 +88,7 @@ const structuredData = {
             "@type": "WebSite",
             "@id": `${siteUrl}#website`,
             url: siteUrl,
-            name: "Ikebana Ohara - Chapitre Yvelines",
+            name: "Ikebana Ohara - Chapitre Yvelines Paris",
             inLanguage: "fr",
             publisher: {
                 "@id": `${siteUrl}#organization`

@@ -23,13 +23,13 @@ export default function PolitiqueConfidentialitePage() {
                         <h1 className="text-4xl font-bold" style={{ fontFamily: "var(--playfair-display)" }}>
                             Politique de confidentialité
                         </h1>
-                        <p className="text-sm">Dernière mise à jour : 24/01/2026</p>
+                        <p className="text-sm">Dernière mise à jour : 13/12/2026</p>
                     </header>
 
                     <section className="space-y-2">
                         <h2 className="text-2xl font-semibold">Responsable de traitement</h2>
                         <p>Association IKEBANA OHARA YVELINES BORDS DE SEINE</p>
-                        <p>Adresse : 26 44 RUE DU PLATEAU DU MOULIN, 78700 CONFLANS-SAINTE-HONORINE</p>
+                        <p>Adresse : 26 RUE DU PLATEAU DU MOULIN, 78700 CONFLANS-SAINTE-HONORINE</p>
                         <p>Email : ikebana.ybs@gmail.com</p>
                         <p>Téléphone : 06 10 36 67 45</p>
                     </section>

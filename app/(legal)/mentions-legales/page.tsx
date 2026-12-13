@@ -23,14 +23,14 @@ export default function MentionsLegalesPage() {
                         <h1 className="text-4xl font-bold" style={{ fontFamily: "var(--playfair-display)" }}>
                             Mentions légales
                         </h1>
-                        <p className="text-sm">Dernière mise à jour : 24/01/2026</p>
+                        <p className="text-sm">Dernière mise à jour : 13/12/2026</p>
                     </header>
 
                     <section className="space-y-2">
                         <h2 className="text-2xl font-semibold">Éditeur du site</h2>
                         <p>Association : IKEBANA OHARA YVELINES BORDS DE SEINE</p>
-                        <p>Nom public : Ikebana Ohara - Chapitre Yvelines</p>
-                        <p>Adresse : 26 44 RUE DU PLATEAU DU MOULIN, 78700 CONFLANS-SAINTE-HONORINE</p>
+                        <p>Nom public : Ikebana Ohara - Chapitre Yvelines Paris</p>
+                        <p>Adresse : 26 RUE DU PLATEAU DU MOULIN, 78700 CONFLANS-SAINTE-HONORINE</p>
                         <p>Téléphone : 06 10 36 67 45</p>
                         <p>SIREN : 852 927 151</p>
                         <p>SIRET : 852 927 151 00013</p>
@@ -63,7 +63,7 @@ export default function MentionsLegalesPage() {
 
                         <p>
                             Les photographies d'arrangements floraux, de fleurs et d'ikebana présentées sur ce site
-                            sont la propriété de l'association <strong>Ikebana Ohara - Chapitre Yvelines Paris</strong>,
+                            sont la propriété de l'association <strong>IKEBANA OHARA YVELINES BORDS DE SEINE</strong>,
                             sauf mention contraire.
                         </p>
 

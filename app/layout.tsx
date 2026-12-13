@@ -10,6 +10,9 @@ import Footer from './components/footer/Footer';
 const siteUrl = "https://ohara-chapitre-yvelines-paris.fr";
 const defaultOgImage = "/images/logo-ikebana-ecole-ohara-paris-yvelines.png";
 
+// Régénère les pages statiques au plus une fois par heure (année du pied de page).
+export const revalidate = 3600;
+
 const roboto = Roboto({
     subsets: ['latin', 'latin-ext'],
     weight: ['300', '400', '500', '700', '900'],

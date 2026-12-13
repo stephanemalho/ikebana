@@ -12,7 +12,12 @@ const shellClass =
 const linkClass =
     "text-sm text-[--secondary-color]/78 underline decoration-[--secondary-color]/20 underline-offset-4 transition hover:text-black";
 
+const yearFormatter = new Intl.DateTimeFormat("fr-FR", { year: "numeric", timeZone: "Europe/Paris" });
+
 const Footer = () => {
+    // Calculée côté serveur ; `revalidate` dans app/layout.tsx la garde à jour sans redéploiement.
+    const currentYear = yearFormatter.format(new Date());
+
     return (
         <footer className="w-full bg-[--primary-color] pb-8 pt-4">
             <Container>
@@ -88,7 +93,7 @@ const Footer = () => {
 
                             <div className="mt-8 border-t border-[--secondary-color]/10 pt-5">
                                 <p className="text-sm text-[--secondary-color]/68">
-                                    © {new Date().getFullYear()} Association Ikebana Ohara. Tous droits réservés.
+                                    © {currentYear} Association IKEBANA OHARA YVELINES BORDS DE SEINE Tous droits réservés.
                                 </p>
                             </div>
                         </div>

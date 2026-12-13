@@ -13,7 +13,7 @@ const HeaderTitle = () => {
                 className="h-auto w-[50px] shrink-0"
             />
             <div className="lg:flex-col lg:align-center z-1 flex-1 text-nowrap hidden lg:flex">
-                <h4>{stringHeader.title}</h4>
+                <p>{stringHeader.title}</p>
                 <div className="text-[--title-color] intro-reveal">
                     {stringHeader.paragraph}
                 </div>

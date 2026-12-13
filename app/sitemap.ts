@@ -18,13 +18,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: `${siteUrl}/mentions-legales`,
-            lastModified: "2026-01-25",
+            lastModified: "2026-12-13",
             changeFrequency: "yearly",
             priority: 0.3
         },
         {
             url: `${siteUrl}/politique-de-confidentialite`,
-            lastModified: "2026-01-24",
+            lastModified: "2026-12-13",
             changeFrequency: "yearly",
             priority: 0.3
         },
