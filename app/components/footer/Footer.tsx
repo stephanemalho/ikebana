@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram } from "lucide-react";
+import { Camera } from "lucide-react";
 
 import CookiePreferencesButton from "../seo/CookiePreferencesButton";
 import HeaderTitle from "../header/headerTitle/HeaderTitle";
@@ -68,7 +68,7 @@ const Footer = () => {
                                             className="flex items-center gap-4 text-[--secondary-color] transition hover:opacity-85"
                                         >
                                             <span className="flex h-11 w-11 items-center justify-center rounded-[16px] border border-white/80 bg-white/85 shadow-[0_10px_24px_rgba(84,52,40,0.08)]">
-                                                <Instagram className="h-5 w-5" aria-hidden="true" />
+                                                <Camera className="h-5 w-5" aria-hidden="true" />
                                             </span>
                                             <span>
                                                 <span className="block text-xs font-semibold uppercase tracking-[0.18em] text-[--secondary-color]/55">

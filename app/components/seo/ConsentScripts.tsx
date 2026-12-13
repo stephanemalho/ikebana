@@ -13,7 +13,6 @@ export default function ConsentScripts() {
 
     useEffect(() => {
         if (isDev) {
-            // eslint-disable-next-line no-console
             console.log("[ConsentScripts] mount/update", {
                 isReady,
                 consent,
@@ -61,13 +60,11 @@ gtag('config', '${GA_MEASUREMENT_ID}', { anonymize_ip: true });
 
         if (consent === "accepted") {
             if (isDev) {
-                // eslint-disable-next-line no-console
                 console.log("[ConsentScripts] consent accepted → inject GA");
             }
             addGa();
         } else {
             if (isDev) {
-                // eslint-disable-next-line no-console
                 console.log("[ConsentScripts] consent refused/unknown → remove GA");
             }
             removeGa();
@@ -76,7 +73,6 @@ gtag('config', '${GA_MEASUREMENT_ID}', { anonymize_ip: true });
         return () => {
             // sécurité en cas de unmount
             if (isDev) {
-                // eslint-disable-next-line no-console
                 console.log("[ConsentScripts] cleanup → remove GA");
             }
             removeGa();

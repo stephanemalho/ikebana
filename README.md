@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Site de l’École Ikebana Ohara — Chapitre Yvelines Paris
 
-## Getting Started
+Ce dépôt contient le site public de l’école. Le propriétaire peut demander à Codex de préparer les modifications, les examiner dans un aperçu, puis les publier via GitHub et Vercel.
 
-First, run the development server:
+## Démarrer sur un nouvel ordinateur
+
+Installer Git, Visual Studio Code et Node.js LTS. Ouvrir ce dossier dans VS Code, puis dans le terminal intégré :
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir http://localhost:3000. Les consignes pour Codex sont dans [AGENTS.md](AGENTS.md), avec les procédures détaillées dans `.agents/skills/`. Le guide des comptes, installations et étapes de reprise est dans [docs/PRISE-EN-MAIN.md](docs/PRISE-EN-MAIN.md).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Vérifications avant publication
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run test:e2e
+npm run build
+```
 
-## Learn More
+Voir le site en local sur ordinateur et mobile avant de fusionner la branche dans `main`. Vercel déploie ensuite la branche de production.
 
-To learn more about Next.js, take a look at the following resources:
+## Outils
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js, React et TypeScript
+- npm, avec `package-lock.json` comme fichier de versions de référence
+- Cypress pour les contrôles de parcours navigateur
+- Vercel pour l’hébergement
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ne jamais ajouter de mot de passe, clé API ou fichier `.env.local` au dépôt. Les valeurs d’environnement de production sont gérées dans Vercel.
